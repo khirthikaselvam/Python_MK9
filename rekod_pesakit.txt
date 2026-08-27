@@ -1,0 +1,11 @@
+REKOD PESAKIT LAMA
+
+Nama: Ali
+Berat: 60 kg
+Tinggi: 1.70 m
+BMI: 20.76
+
+Nama: Siti
+Berat: 50 kg
+Tinggi: 1.60 m
+BMI: 19.53
